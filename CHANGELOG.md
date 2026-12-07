@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+### Changed
+- Internal CI updates only
+
 ## 5.0.12 - 2026-11-10
 ### Added
 - Added support for Moodle 5.3

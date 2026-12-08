@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 5.0.13 - 2026-12-08
 ### Changed
 - Internal CI updates only
 
